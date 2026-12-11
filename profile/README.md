@@ -1,4 +1,18 @@
+<p align="center">
+  <a href="https://github.com/Ryno-Crypto-Mining-Services/terrahash-autopilot-plugin">
+    <img src="https://raw.githubusercontent.com/Ryno-Crypto-Mining-Services/terrahash-autopilot-plugin/main/assets/terrahash-autopilot-hero.jpg" alt="TerraHash Autopilot" />
+  </a>
+</p>
 
+## TerraHash Autopilot
+
+**Agent Powered Bitcoin Mining Planner & Network Intelligence Platform**
+
+Plugin and skills for connecting to the TerraHash Autopilot multi-agent suite and BTC intelligence services.
+
+👉 [Explore the TerraHash Autopilot plugin](https://github.com/Ryno-Crypto-Mining-Services/terrahash-autopilot-plugin)
+
+---
 
 # 🔋 Ryno Crypto Mining Services
 
@@ -57,22 +71,3 @@ We're building the future of Bitcoin mining infrastructure. Interested in:
 
 - Contributing to our open-source projects
 - Exploring partnership opportunities
-- Learning about our technology
-
-**Visit us**: [rynocrypto.com](https://rynocrypto.com)
-
-**Connect with us**:
-- LinkedIn: [Ryno Crypto Mining Services, LLC](https://www.linkedin.com/company/109889068)
-- 𝕏 (Twitter): [@RynoMining](https://x.com/RynoMining)
-- Bluesky: [@rynomining.bsky.social](https://bsky.app/profile/rynomining.bsky.social)
-- YouTube: [Ryno Crypto Mining](https://www.youtube.com/channel/UCQxX-_FZ8NUIFK1MdSse2AQ)
-- Moltbook: [Ryno_CryptoClaw](https://www.moltbook.com/u/ryno_cryptoclaw)
-- Yakihonne: [ryno@rynocrypto.com](https://yakihonne.com/profile/ryno@rynocrypto.com)
-
-## 📍 Location
-
-Based in the United States 🇺🇸
-
----
-
-*Building the infrastructure for the future of Bitcoin mining*
