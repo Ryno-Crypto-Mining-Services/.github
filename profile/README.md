@@ -71,3 +71,19 @@ We're building the future of Bitcoin mining infrastructure. Interested in:
 
 - Contributing to our open-source projects
 - Exploring partnership opportunities
+- Learning about our technology
+
+Visit us: [rynocrypto.com](https://rynocrypto.com)
+
+Connect with us:
+- LinkedIn: [Ryno Crypto Mining Services, LLC](https://www.linkedin.com/company/ryno-crypto-mining-services-llc/)
+- 𝕏 (Twitter): [@RynoMining](https://x.com/RynoMining)
+- Bluesky: [@rynomining.bsky.social](https://bsky.app/profile/rynomining.bsky.social)
+- YouTube: [Ryno Crypto Mining](https://www.youtube.com/@rynocryptomining)
+- Yakihonne: [ryno@rynocrypto.com](https://yakihonne.com/profile/ryno@hashgrid.net)
+
+## 📍 Location
+
+Based in the United States 🇺🇸
+
+*Building the infrastructure for the future of Bitcoin mining*
